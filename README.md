@@ -1,6 +1,6 @@
 # Hi, I'm Mohammed
 
-Cybersecurity Engineering student at Abu Dhabi University (graduating February 2027). I work across penetration testing, vulnerability assessment, malware analysis and applied machine learning for security. I'm looking for an entry-level role in cybersecurity or IT in the UAE.
+Cybersecurity Engineering graduate from Abu Dhabi University, interested in forensic investigations and law enforcement. I'm looking for entry-level roles in cybersecurity or IT in the UAE.
 
 ## What I'm working on
 
@@ -20,7 +20,6 @@ Cybersecurity Engineering student at Abu Dhabi University (graduating February 2
 |---|---|
 | Malware-DNA (XAI module) | XGBoost on 156 static PE features, 99.33% detection at 0.61% false positives on a held-out test set, and 92.9% detection on 16 unseen malware families |
 | [HackTheBox: Untrusted Node](https://github.com/mohammed-mamounn/write-ups/tree/main/HackTheBox/Challenges/Untrusted_Node) | Custom `pwntools` exploit for a Photon Number Splitting attack on BB84 QKD |
-<!-- Add XAI-IDS and Private PKI rows here once their repos are public. -->
 
 ## Contact
 
